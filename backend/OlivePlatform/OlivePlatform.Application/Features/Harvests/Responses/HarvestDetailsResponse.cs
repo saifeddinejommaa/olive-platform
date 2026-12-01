@@ -13,6 +13,7 @@ namespace OlivePlatform.Application.Features.Harvests.Responses
         public string Reference { get; set; } = string.Empty;
         public int PlotId { get; set; }
         public string PlotReference { get; set; } = string.Empty;
+        public string PlotName { get; set; } = string.Empty;
 
         public HarvestType HarvestType { get; set; }
         public DateTime PlannedDate { get; set; }

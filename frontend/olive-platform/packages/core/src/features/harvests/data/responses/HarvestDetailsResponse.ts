@@ -8,6 +8,7 @@ export interface HarvestDetailsResponse {
   reference: string;
   plotId: number;
   plotReference: string;
+  plotName: string;
   varietyId: number;
   seasonId: number;
   harvestedTrees: number;

@@ -6,6 +6,8 @@ export type HarvestForListResponse = {
 
     plotId: number;
 
+    plotReference: string;
+
     plotName: string;
 
     plannedDate: string;

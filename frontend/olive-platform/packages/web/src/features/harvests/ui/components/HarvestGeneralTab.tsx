@@ -277,6 +277,15 @@ export default function HarvestGeneralTab({
 
           <div className="info-grid">
             <InfoFieldWidget
+              label="Parcelle"
+              value={
+                harvest.plotName
+                  ? `${harvest.plotReference} — ${harvest.plotName}`
+                  : harvest.plotReference
+              }
+            />
+
+            <InfoFieldWidget
               label="Variété"
               value={getOliveVarietyLabel(harvest.variety)}
             />

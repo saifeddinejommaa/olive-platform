@@ -12,6 +12,8 @@ export interface HarvestDetails {
 
   plotReference: string;
 
+  plotName: string;
+
   harvestType: number;
 
   variety: OliveVarieties;

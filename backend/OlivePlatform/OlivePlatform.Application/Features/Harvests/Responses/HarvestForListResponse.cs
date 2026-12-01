@@ -13,7 +13,7 @@ public class HarvestForListResponse
 
     public int PlotId { get; set; }
 
-    public int PlotReference { get; set; }
+    public string PlotReference { get; set; } = null!;
 
     public string PlotName { get; set; } = null!;
 

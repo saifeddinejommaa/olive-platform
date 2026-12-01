@@ -15,6 +15,8 @@ export function HarvestDetailsMapper(
     
     plotReference: response.plotReference,
 
+    plotName: response.plotName,
+
     plannedDate: response.plannedDate,
 
     quantityKg: response.quantityKg,

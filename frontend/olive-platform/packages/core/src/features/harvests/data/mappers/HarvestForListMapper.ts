@@ -13,6 +13,10 @@ export function HarvestForListMapper(
 
     plotId: response.plotId,
 
+    plotReference: response.plotReference,
+
+    plotName: response.plotName,
+
     plannedDate: response.plannedDate,
 
     quantityKg: response.quantityKg,

@@ -5,6 +5,8 @@ export interface HarvestForList {
   id: number;
   reference: string;
   plotId: number;
+  plotReference: string;
+  plotName: string;
   variety: OliveVarieties;
   harvestedTrees: number;
   plannedTrees: number;

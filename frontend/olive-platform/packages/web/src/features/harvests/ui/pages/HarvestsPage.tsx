@@ -61,10 +61,9 @@ export default function HarvestsPage() {
           : "-",
     },
     {
-      key: "plannedTrees" as keyof HarvestForList,
-      label: "Arbres planifiés",
-      render: (item: HarvestForList) =>
-        item.plannedTrees?.toLocaleString("fr-FR") ?? "0",
+      key: "plotReference" as keyof HarvestForList,
+      label: "Parcelle",
+      render: (item: HarvestForList) => item.plotReference || "-",
     },
     {
       key: "harvestedTrees" as keyof HarvestForList,
